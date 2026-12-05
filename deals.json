@@ -1,19 +1,6 @@
 {
   "deals": [
     {
-      "id": "B078TN99F9",
-      "title": "2 Bags/$23.96 or less FS AMZ S&S and Q Lavazza Espresso Whole Bean Coffee, Medium Roast, 100% Arabica, 2.2 lb Bag - (Pack of 2)",
-      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22793313.thumb",
-      "price": "$23.96",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B078TN99F9?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1796466587,
-      "score": 5,
-      "discount": 100
-    },
-    {
       "id": "B0BVF476TZ",
       "title": "*HOT* High Waisted Leggings as low as $4.79!",
       "image": "https://moneysavingmom.com/wp-content/uploads/2026/05/High-Waisted-Leggings-3-Pack.jpg",
@@ -22,7 +9,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0BVF476TZ?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466713,
+      "timestamp": 1796502019,
       "score": 4,
       "discount": 0
     },
@@ -35,7 +22,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/OGX-Conditioner-Thickening-Moisturizes-Strengthens/dp/B0FSPHXKF2?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1796466722,
+      "timestamp": 1796502028,
       "score": 3,
       "discount": 0
     },
@@ -48,7 +35,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B08RD6S5HF?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466707,
+      "timestamp": 1796502012,
       "score": 3,
       "discount": 0
     },
@@ -61,7 +48,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Puffs-Lotion-Facial-Tissue-Tissues/dp/B09YKRZR22?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1796466705,
+      "timestamp": 1796502010,
       "score": 3,
       "discount": 0
     },
@@ -74,7 +61,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0787GLBMV?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466701,
+      "timestamp": 1796502006,
       "score": 3,
       "discount": 0
     },
@@ -87,7 +74,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0CFLBLPTN?tag=syncflow-20",
       "category": "Baby",
-      "timestamp": 1796466700,
+      "timestamp": 1796502005,
       "score": 3,
       "discount": 0
     },
@@ -100,20 +87,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0H4ZPLWFP?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1796466696,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "0764237268",
-      "title": "Eos Hand Cream only $3.37 shipped {Stocking Stuffer Idea!}",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2025/01/EOS-Shea-Better-Hand-Cream.jpg",
-      "price": "$3.37",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/0764237268?tag=syncflow-20",
-      "category": "Beauty",
-      "timestamp": 1796466695,
+      "timestamp": 1796502003,
       "score": 3,
       "discount": 0
     },
@@ -126,20 +100,59 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B08RSVNR3D?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466695,
+      "timestamp": 1796502002,
       "score": 3,
       "discount": 0
     },
     {
-      "id": "B0DJGDC3BD",
-      "title": "Amazon Fire TV Stick HD (Newest Model) w/ Alexa Voice Remote $17.99 + Free Shipping w/ Prime",
-      "image": "https://static.slickdealscdn.com/attachment/3/6/0/4/2/3/2/7/300x300/22793661.thumb",
-      "price": "$17.99",
+      "id": "B07PFVNK3T",
+      "title": "$5.69 or $4.88 | 30-Oz Amazon Grocery Organic Refined Coconut Oil at Amazon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22794273.thumb",
+      "price": "$5.69",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0DJGDC3BD?tag=syncflow-20",
+      "url": "https://www.amazon.com/dp/B07PFVNK3T?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466587,
+      "timestamp": 1796501902,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B0FMS779RQ",
+      "title": "95 Pcs LEGO Friends Axolotl Adventure Boat (42681) $6.99 + Free S&H w/ Prime or $35+ @Amazon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22796901.thumb",
+      "price": "$6.99",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0FMS779RQ?tag=syncflow-20",
+      "category": "Gifts",
+      "timestamp": 1796501892,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B07QFTGGYF",
+      "title": "travel inspira Luggage Scale Digital Suitcase Weight Scale for Travel | Blue Backlight, 110 Pounds Amazon $7.59",
+      "image": "https://static.slickdealscdn.com/attachment/1/7/0/5/8/6/300x300/22797552.thumb",
+      "price": "$7.59",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B07QFTGGYF?tag=syncflow-20",
+      "category": "Accessories",
+      "timestamp": 1796501884,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B08CD18J6J",
+      "title": "12.4\" 8-Tubes 288 LED Meteor Shower Rain Christmas Lights (Blue) $5",
+      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22792710.thumb",
+      "price": "$5",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B08CD18J6J?tag=syncflow-20",
+      "category": "Gifts",
+      "timestamp": 1796501829,
       "score": 3,
       "discount": 0
     },
@@ -152,7 +165,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0B6ZZVGNX?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466737,
+      "timestamp": 1796502043,
       "score": 2,
       "discount": 0
     },
@@ -165,7 +178,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B00N0JIACS?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466732,
+      "timestamp": 1796502039,
       "score": 2,
       "discount": 0
     },
@@ -178,7 +191,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0792T5NZX?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466724,
+      "timestamp": 1796502030,
       "score": 2,
       "discount": 0
     },
@@ -191,7 +204,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0CM3CF17J?tag=syncflow-20",
       "category": "Tech",
-      "timestamp": 1796466723,
+      "timestamp": 1796502029,
       "score": 2,
       "discount": 0
     },
@@ -204,7 +217,20 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0B59CW39H?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466712,
+      "timestamp": 1796502018,
+      "score": 2,
+      "discount": 0
+    },
+    {
+      "id": "0764237268",
+      "title": "Izze Sparkling Juice Variety Pack (24 count) only $11.39 shipped!",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2026/05/Izze-Sparkling-Juice.jpg",
+      "price": "$11.39",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/0764237268?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1796501999,
       "score": 2,
       "discount": 0
     },
@@ -217,7 +243,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/FirsTime-Antique-Contour-Wall-Clock/dp/B00NQAKH8Q/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466689,
+      "timestamp": 1796501994,
       "score": 2,
       "discount": 0
     },
@@ -230,7 +256,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0018CE8LQ/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Pets",
-      "timestamp": 1796466687,
+      "timestamp": 1796501992,
       "score": 2,
       "discount": 0
     },
@@ -243,7 +269,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B01EH5SAIM/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Home",
-      "timestamp": 1796466684,
+      "timestamp": 1796501989,
       "score": 2,
       "discount": 0
     },
@@ -256,8 +282,60 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Peacock-Costume-Small-One-Color/dp/B00AUJ2PMW/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Baby",
-      "timestamp": 1796466681,
+      "timestamp": 1796501986,
       "score": 2,
+      "discount": 0
+    },
+    {
+      "id": "B0FJ2X253H",
+      "title": "$13 | Sony INZONE Mat-D Speed-Type Large 18.9\" x 15.7\" Cloth Gaming Mousepad at Amazon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22756917.thumb",
+      "price": "$13",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0FJ2X253H?tag=syncflow-20",
+      "category": "Gaming",
+      "timestamp": 1796501887,
+      "score": 2,
+      "discount": 0
+    },
+    {
+      "id": "B0D47DZXD7",
+      "title": "AEROQUEST Kids' 1:16 Lamborghini Aventador SVJ RC Car (Green) $23.75 + Free S&H",
+      "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22797291.thumb",
+      "price": "$23.75",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0D47DZXD7?tag=syncflow-20",
+      "category": "Baby",
+      "timestamp": 1796501873,
+      "score": 2,
+      "discount": 0
+    },
+    {
+      "id": "B07V2GZRG8",
+      "title": "$30 or $27.50* | 100-Ct Lavazza Blue Espresso Gold Selection Coffee Capsules at Amazon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22795179.thumb",
+      "price": "$30",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B07V2GZRG8?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1796501885,
+      "score": 1,
+      "discount": 0
+    },
+    {
+      "id": "B0FNRJR2NP",
+      "title": "Coostar Men's Waterproof Snow Boots (Various) $36 + Free S&H",
+      "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/22797459.thumb",
+      "price": "$36",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0FNRJR2NP?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1796501867,
+      "score": 1,
       "discount": 0
     },
     {
@@ -269,7 +347,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/1668236516?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466736,
+      "timestamp": 1796502042,
       "score": 0,
       "discount": 0
     },
@@ -282,7 +360,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B093HBBMPT?tag=syncflow-20",
       "category": "Gaming",
-      "timestamp": 1796466733,
+      "timestamp": 1796502040,
       "score": 0,
       "discount": 0
     },
@@ -295,7 +373,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B08MJZYW8P?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1796466731,
+      "timestamp": 1796502038,
       "score": 0,
       "discount": 0
     },
@@ -308,7 +386,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Playground-AI-Powered-Transforms-Not-Machine-Specific/dp/B0D2JGYX3F?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466729,
+      "timestamp": 1796502035,
       "score": 0,
       "discount": 0
     },
@@ -321,7 +399,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B079RPBQ4R?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466694,
+      "timestamp": 1796502001,
       "score": 0,
       "discount": 0
     },
@@ -334,7 +412,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/fire-tv-stick-with-3rd-gen-alexa-voice-remote/dp/B08C1W5N87?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466677,
+      "timestamp": 1796501982,
       "score": 0,
       "discount": 0
     },
@@ -347,7 +425,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/SIDIZ-Highly-Adjustable-Ergonomic-TNB500HLDA/dp/B083FBN9BH?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466675,
+      "timestamp": 1796501979,
       "score": 0,
       "discount": 0
     },
@@ -360,7 +438,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Peanuts-Snoopy-Halloween-Costume-T-Shirt/dp/B07GNYFPWW/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466671,
+      "timestamp": 1796501974,
       "score": 0,
       "discount": 0
     },
@@ -373,7 +451,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Cuddle-Barn-Snowman-Animated-Wonderful/dp/B0958TG22T?tag=syncflow-20",
       "category": "Gifts",
-      "timestamp": 1796466670,
+      "timestamp": 1796501972,
       "score": 0,
       "discount": 0
     },
@@ -386,23 +464,10 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Introducing-sound-compact-speaker-Lavender/dp/B09ZXJDSL5?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1796466668,
-      "score": 0,
-      "discount": 0
-    },
-    {
-      "id": "B0FFJCHP6W",
-      "title": "$79.99* | 360mm MSI MAG Coreliquid A12 360 AIO ARGB CPU Liquid Cooler (Black) at Amazon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22729296.thumb",
-      "price": "$79.99",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0FFJCHP6W?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1796466597,
+      "timestamp": 1796501970,
       "score": 0,
       "discount": 0
     }
   ],
-  "updated": 1796466737
+  "updated": 1796502043
 }
