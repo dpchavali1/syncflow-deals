@@ -9,34 +9,8 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Goldfish-Cheddar-Cheese-Crackers-Carton/dp/B0BZB51C1R?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485988,
+      "timestamp": 1797511811,
       "score": 4,
-      "discount": 0
-    },
-    {
-      "id": "B08DVLWS4S",
-      "title": "Amazon Grocery Chocolate Chips, 12 oz as low as $2.42!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2026/03/IMG_3006-630x840.jpg",
-      "price": "$2.42",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/Amazon-Brand-Happy-Chocolate-Baking/dp/B08DVLWS4S?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797486022,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B000FNFL0G",
-      "title": "Royal Dansk Cookies only $3.81 shipped!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2020/04/Screen-Shot-2020-04-17-at-11.40.28-AM.png",
-      "price": "$3.81",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/Royal-Dansk-Selection-Preservatives-Coloring/dp/B000FNFL0G/ref=as_li_ss_tl?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797486016,
-      "score": 3,
       "discount": 0
     },
     {
@@ -48,7 +22,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B0BBNC6WCM?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797486013,
+      "timestamp": 1797511837,
       "score": 3,
       "discount": 0
     },
@@ -61,7 +35,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B07BQXJ123?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797486011,
+      "timestamp": 1797511834,
       "score": 3,
       "discount": 0
     },
@@ -74,7 +48,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B08RSVNR3D?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797486011,
+      "timestamp": 1797511834,
       "score": 3,
       "discount": 0
     },
@@ -87,7 +61,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B07X62WVM4?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797486011,
+      "timestamp": 1797511834,
       "score": 3,
       "discount": 0
     },
@@ -100,7 +74,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B07X264CSK?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485996,
+      "timestamp": 1797511820,
       "score": 3,
       "discount": 0
     },
@@ -113,7 +87,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485996,
+      "timestamp": 1797511820,
       "score": 3,
       "discount": 0
     },
@@ -126,7 +100,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Dr-Teals-Soaking-Solution-Lavender/dp/B00LW1KAYC?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485994,
+      "timestamp": 1797511817,
       "score": 3,
       "discount": 0
     },
@@ -139,7 +113,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485991,
+      "timestamp": 1797511815,
       "score": 3,
       "discount": 0
     },
@@ -152,7 +126,46 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/0764237268?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1797485989,
+      "timestamp": 1797511812,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B0G2T3BVS1",
+      "title": "$6.99: LEGO Fortnite Tomatohead Building Toy (210 Pcs, 77079) at Amazon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22970520.thumb",
+      "price": "$6.99",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0G2T3BVS1?tag=syncflow-20",
+      "category": "Gifts",
+      "timestamp": 1797511715,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B01N6B47GF",
+      "title": "$5.30 S&S Meguiar's Quik Interior Detailer Wipes - This Non-Greasy Formula Cleans and Protects All Interior Surfaces - Amazon",
+      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22932807.thumb",
+      "price": "$5.30",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B01N6B47GF?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797511707,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B0BZJPXBL7",
+      "title": "15.25-Oz Amazon Grocery Canned Whole Kernel Corn $0.50 or less w/ S&S",
+      "image": "https://static.slickdealscdn.com/attachment/1/7/2/9/6/9/0/300x300/22968645.thumb",
+      "price": "$0.50",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/Amazon-Fresh-Canned-Whole-Kernel/dp/B0BZJPXBL7/ref=sr_1_1_ffob_sspa?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797511679,
       "score": 3,
       "discount": 0
     },
@@ -165,7 +178,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0DR2H1R8D?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797486011,
+      "timestamp": 1797511834,
       "score": 2,
       "discount": 0
     },
@@ -178,7 +191,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/RAYOVAC-60-Pack-Alkaline-Batteries-815-60PPK/dp/B00LHSAARW?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797486003,
+      "timestamp": 1797511827,
       "score": 2,
       "discount": 0
     },
@@ -191,7 +204,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GVKY8379?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485989,
+      "timestamp": 1797511812,
       "score": 2,
       "discount": 0
     },
@@ -204,7 +217,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/FirsTime-Antique-Contour-Wall-Clock/dp/B00NQAKH8Q/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485982,
+      "timestamp": 1797511806,
       "score": 2,
       "discount": 0
     },
@@ -217,7 +230,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0018CE8LQ/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Pets",
-      "timestamp": 1797485981,
+      "timestamp": 1797511804,
       "score": 2,
       "discount": 0
     },
@@ -230,7 +243,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B01EH5SAIM/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Home",
-      "timestamp": 1797485977,
+      "timestamp": 1797511800,
       "score": 2,
       "discount": 0
     },
@@ -243,33 +256,33 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Peacock-Costume-Small-One-Color/dp/B00AUJ2PMW/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Baby",
-      "timestamp": 1797485974,
+      "timestamp": 1797511797,
       "score": 2,
       "discount": 0
     },
     {
-      "id": "B0DVRJGX6T",
-      "title": "$23.69: PowerA Advantage Plus Wired Controller for Xbox Series X|S - Night Blossom at Amazon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22872591.thumb",
-      "price": "$23.69",
+      "id": "B0HGL1RHF5",
+      "title": "Rapbin Maxi Dresses for Women V Neck Linen Casual Dress with Pockets $11.24 AC",
+      "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22879230.thumb",
+      "price": "$11.24",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0DVRJGX6T?tag=syncflow-20",
-      "category": "Gaming",
-      "timestamp": 1797485899,
+      "url": "https://www.amazon.com/dp/B0HGL1RHF5?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797511715,
       "score": 2,
       "discount": 0
     },
     {
-      "id": "B0C7J34R83",
-      "title": "PajamaGram Fuzzy Pajamas For Women Blue Paisley, XL($10.08)",
-      "image": "https://static.slickdealscdn.com/attachment/3/5/8/7/6/9/7/3/300x300/22967661.thumb",
-      "price": "$10.08",
+      "id": "B08VDDKVL5",
+      "title": "National Geographic: Super Gross Chemistry Lab Stem Kit w/ 45 Experiments $15",
+      "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22970175.thumb",
+      "price": "$15",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0C7J34R83?tag=syncflow-20",
-      "category": "Tech",
-      "timestamp": 1797485883,
+      "url": "https://www.amazon.com/dp/B08VDDKVL5?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797511680,
       "score": 2,
       "discount": 0
     },
@@ -282,7 +295,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0FVSJLXM3?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485989,
+      "timestamp": 1797511812,
       "score": 1,
       "discount": 0
     },
@@ -295,7 +308,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Jack-Links-Teriyaki-Protein-5-0-625oz/dp/B07NR396XP?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1797486024,
+      "timestamp": 1797511847,
       "score": 0,
       "discount": 0
     },
@@ -308,7 +321,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B093HBBMPT?tag=syncflow-20",
       "category": "Gaming",
-      "timestamp": 1797486008,
+      "timestamp": 1797511832,
       "score": 0,
       "discount": 0
     },
@@ -321,7 +334,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B08MJZYW8P?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1797486005,
+      "timestamp": 1797511828,
       "score": 0,
       "discount": 0
     },
@@ -334,7 +347,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Playground-AI-Powered-Transforms-Not-Machine-Specific/dp/B0D2JGYX3F?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797486003,
+      "timestamp": 1797511827,
       "score": 0,
       "discount": 0
     },
@@ -347,7 +360,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B082TPDTM2?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485995,
+      "timestamp": 1797511818,
       "score": 0,
       "discount": 0
     },
@@ -360,7 +373,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/fire-tv-stick-with-3rd-gen-alexa-voice-remote/dp/B08C1W5N87?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485969,
+      "timestamp": 1797511793,
       "score": 0,
       "discount": 0
     },
@@ -373,7 +386,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/SIDIZ-Highly-Adjustable-Ergonomic-TNB500HLDA/dp/B083FBN9BH?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485967,
+      "timestamp": 1797511791,
       "score": 0,
       "discount": 0
     },
@@ -386,7 +399,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Peanuts-Snoopy-Halloween-Costume-T-Shirt/dp/B07GNYFPWW/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485963,
+      "timestamp": 1797511786,
       "score": 0,
       "discount": 0
     },
@@ -399,7 +412,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Cuddle-Barn-Snowman-Animated-Wonderful/dp/B0958TG22T?tag=syncflow-20",
       "category": "Gifts",
-      "timestamp": 1797485961,
+      "timestamp": 1797511785,
       "score": 0,
       "discount": 0
     },
@@ -412,10 +425,36 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Introducing-sound-compact-speaker-Lavender/dp/B09ZXJDSL5?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797485959,
+      "timestamp": 1797511783,
+      "score": 0,
+      "discount": 0
+    },
+    {
+      "id": "B08LQY2D2P",
+      "title": "UGG Mens Scuff Slipper, Dark Grey, for $65",
+      "image": "https://static.slickdealscdn.com/attachment/9/2/3/2/7/8/3/300x300/22970793.thumb",
+      "price": "$65",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B08LQY2D2P?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797511699,
+      "score": 0,
+      "discount": 0
+    },
+    {
+      "id": "B0HFWNHZZB",
+      "title": "MERONTE MR7566-WF HEPA Air Purifier for Large Room Home, 3600 ft\u00b2 with 3 Modes $59.99",
+      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22882488.thumb",
+      "price": "$59.99",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0HFWNHZZB?tag=syncflow-20",
+      "category": "Home",
+      "timestamp": 1797511695,
       "score": 0,
       "discount": 0
     }
   ],
-  "updated": 1797486025
+  "updated": 1797511848
 }
