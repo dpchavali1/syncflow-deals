@@ -9,21 +9,8 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Goldfish-Cheddar-Cheese-Crackers-Carton/dp/B0BZB51C1R?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681112,
+      "timestamp": 1797699338,
       "score": 4,
-      "discount": 0
-    },
-    {
-      "id": "B08RSVNR3D",
-      "title": "Amazon Grocery Marshmallows, 10 Oz, only $0.90 shipped!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2026/07/Amazon-Grocery-Marshmallows.jpg",
-      "price": "$0.90",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B08RSVNR3D?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797681143,
-      "score": 3,
       "discount": 0
     },
     {
@@ -35,7 +22,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B07X264CSK?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681128,
+      "timestamp": 1797699354,
       "score": 3,
       "discount": 0
     },
@@ -48,7 +35,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Dr-Teals-Soaking-Solution-Lavender/dp/B00LW1KAYC?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681126,
+      "timestamp": 1797699351,
       "score": 3,
       "discount": 0
     },
@@ -61,7 +48,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681120,
+      "timestamp": 1797699345,
       "score": 3,
       "discount": 0
     },
@@ -74,7 +61,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/OGX-Conditioner-Thickening-Moisturizes-Strengthens/dp/B0FSPHXKF2?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1797681118,
+      "timestamp": 1797699344,
       "score": 3,
       "discount": 0
     },
@@ -87,7 +74,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B07BQXJ123?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681111,
+      "timestamp": 1797699337,
       "score": 3,
       "discount": 0
     },
@@ -100,7 +87,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Natural-Vitality-Anti-Stress-Magnesium-Supplement/dp/B078KJLT6G?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681111,
+      "timestamp": 1797699337,
       "score": 3,
       "discount": 0
     },
@@ -113,20 +100,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B074N8ZYLX?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681109,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B0DK4FDMRM",
-      "title": "Nilla Wafers Mini Cookies, 10 Snack Packs only $2.57 shipped!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
-      "price": "$2.57",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797681103,
+      "timestamp": 1797699335,
       "score": 3,
       "discount": 0
     },
@@ -139,7 +113,20 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B07GKVBQDG?tag=syncflow-20",
       "category": "Home",
-      "timestamp": 1797681102,
+      "timestamp": 1797699329,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B0DK4FDMRM",
+      "title": "Nilla Wafers Mini Cookies, 10 Snack Packs only $2.57 shipped!",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
+      "price": "$2.57",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797699329,
       "score": 3,
       "discount": 0
     },
@@ -152,21 +139,34 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/0764237268?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681100,
+      "timestamp": 1797699326,
       "score": 3,
       "discount": 0
     },
     {
-      "id": "B0DR2H1R8D",
-      "title": "Women\u2019s Casual Midi Maxi Dress only $19.99!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2026/02/Womens-Summer-2026-Casual-Midi-Maxi-Dresses-630x744.jpg",
-      "price": "$19.99",
+      "id": "B09RKDGYJD",
+      "title": "*HOT* Collagen Gummies with Biotin, 60-Count only $17.35 shipped {Gretchen Loves These!}",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2025/05/Screenshot-2025-05-01-at-3.43.00\u202fPM-630x778.jpg",
+      "price": "$17.35",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0DR2H1R8D?tag=syncflow-20",
+      "url": "https://www.amazon.com/Biotin-Vitamins-Collagen-Keratin-Supplement/dp/B09RKDGYJD?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681143,
-      "score": 2,
+      "timestamp": 1797699325,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B0D5K3NJ6S",
+      "title": "Happy Duo Family Dates (40 Scratch Off Cards) only $9.99! {Winter Family Activity!}",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2026/05/Happy-Duo-Family-Dates-40-Scratch-Off-Cards--630x780.jpg",
+      "price": "$9.99",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0D5K3NJ6S?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797699325,
+      "score": 3,
       "discount": 0
     },
     {
@@ -178,7 +178,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/RAYOVAC-60-Pack-Alkaline-Batteries-815-60PPK/dp/B00LHSAARW?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681135,
+      "timestamp": 1797699361,
       "score": 2,
       "discount": 0
     },
@@ -191,7 +191,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/FirsTime-Antique-Contour-Wall-Clock/dp/B00NQAKH8Q/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681093,
+      "timestamp": 1797699319,
       "score": 2,
       "discount": 0
     },
@@ -204,7 +204,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0018CE8LQ/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Pets",
-      "timestamp": 1797681091,
+      "timestamp": 1797699318,
       "score": 2,
       "discount": 0
     },
@@ -217,7 +217,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B01EH5SAIM/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Home",
-      "timestamp": 1797681087,
+      "timestamp": 1797699314,
       "score": 2,
       "discount": 0
     },
@@ -230,46 +230,33 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Peacock-Costume-Small-One-Color/dp/B00AUJ2PMW/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "Baby",
-      "timestamp": 1797681084,
+      "timestamp": 1797699311,
       "score": 2,
       "discount": 0
     },
     {
-      "id": "B0HHD2F28N",
-      "title": "Candle Wax Warmer Lamp w/ Timer & Dimmer (Height Adjustable) w/ Promo Code $16.19 w/ Prime",
-      "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22924611.thumb",
-      "price": "$16.19",
+      "id": "B0DQNMJ2CX",
+      "title": "FAOGO W23 130,000 RPM Cordless Electric Air Duster w/ 4 Nozzles $16.20",
+      "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/23003673.thumb",
+      "price": "$16.20",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0HHD2F28N?tag=syncflow-20",
-      "category": "Home",
-      "timestamp": 1797680993,
-      "score": 2,
-      "discount": 0
-    },
-    {
-      "id": "B0GK2R5QGQ",
-      "title": "Lodge Pre-Seasoned Cast Iron Skillet, 10.25 Inches, USA Icons $15 or 12 Inches, Spacious Skies $16",
-      "image": "https://static.slickdealscdn.com/attachment/1/7/7/6/7/6/300x300/23000271.thumb",
-      "price": "$15",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0GK2R5QGQ?tag=syncflow-20",
+      "url": "https://www.amazon.com/dp/B0DQNMJ2CX?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797680993,
+      "timestamp": 1797699197,
       "score": 2,
       "discount": 0
     },
     {
-      "id": "B0H7SDS4QK",
-      "title": "LISEN 45W USB-C Smart Display Charger (Various Colors) $24",
-      "image": "https://static.slickdealscdn.com/attachment/3/0/6/6/3/5/5/9/300x300/22971609.thumb",
-      "price": "$24",
+      "id": "B01JPOLKDW",
+      "title": "Logitech M330 Silent Plus Wireless Mouse (Black or Grey) $13 + Free S&H",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/22980606.thumb",
+      "price": "$13",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0H7SDS4QK?tag=syncflow-20",
+      "url": "https://www.amazon.com/dp/B01JPOLKDW?tag=syncflow-20",
       "category": "Tech",
-      "timestamp": 1797680963,
+      "timestamp": 1797699197,
       "score": 2,
       "discount": 0
     },
@@ -282,7 +269,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0HC1GCF71?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681120,
+      "timestamp": 1797699345,
       "score": 1,
       "discount": 0
     },
@@ -295,33 +282,20 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0FVSJLXM3?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681102,
-      "score": 1,
-      "discount": 0
-    },
-    {
-      "id": "B0FMQXQBGT",
-      "title": "$42.50: Dominos Pizza $50 eGift Card at Amazon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23001198.thumb",
-      "price": "$42.50",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/Dominos-Pizza-DominosPizza_Standard_50-eGift-Card/dp/B0FMQXQBGT?tag=syncflow-20",
-      "category": "Gifts",
-      "timestamp": 1797680992,
+      "timestamp": 1797699329,
       "score": 1,
       "discount": 0
     },
     {
       "id": "B0HM4BR2FJ",
-      "title": "$50 Starbucks eGift Card (Digital Delivery) $42.50",
+      "title": "$50 Starbucks eGift Card or Singing eGift Card (Digital Delivery) $42.50",
       "image": "https://static.slickdealscdn.com/attachment/1/5/0/7/0/1/0/300x300/23001114.thumb",
       "price": "$50",
       "rating": "N/A",
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0HM4BR2FJ?tag=syncflow-20",
       "category": "Gifts",
-      "timestamp": 1797680962,
+      "timestamp": 1797699211,
       "score": 1,
       "discount": 0
     },
@@ -334,7 +308,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B093HBBMPT?tag=syncflow-20",
       "category": "Gaming",
-      "timestamp": 1797681140,
+      "timestamp": 1797699365,
       "score": 0,
       "discount": 0
     },
@@ -347,7 +321,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B08MJZYW8P?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1797681137,
+      "timestamp": 1797699362,
       "score": 0,
       "discount": 0
     },
@@ -360,7 +334,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Playground-AI-Powered-Transforms-Not-Machine-Specific/dp/B0D2JGYX3F?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681136,
+      "timestamp": 1797699361,
       "score": 0,
       "discount": 0
     },
@@ -373,7 +347,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B082TPDTM2?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681127,
+      "timestamp": 1797699352,
       "score": 0,
       "discount": 0
     },
@@ -386,7 +360,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GVKY8379?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681098,
+      "timestamp": 1797699325,
       "score": 0,
       "discount": 0
     },
@@ -399,7 +373,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/fire-tv-stick-with-3rd-gen-alexa-voice-remote/dp/B08C1W5N87?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681080,
+      "timestamp": 1797699307,
       "score": 0,
       "discount": 0
     },
@@ -412,7 +386,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/SIDIZ-Highly-Adjustable-Ergonomic-TNB500HLDA/dp/B083FBN9BH?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681078,
+      "timestamp": 1797699305,
       "score": 0,
       "discount": 0
     },
@@ -425,7 +399,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Peanuts-Snoopy-Halloween-Costume-T-Shirt/dp/B07GNYFPWW/ref=as_li_ss_tl?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681073,
+      "timestamp": 1797699301,
       "score": 0,
       "discount": 0
     },
@@ -438,7 +412,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Cuddle-Barn-Snowman-Animated-Wonderful/dp/B0958TG22T?tag=syncflow-20",
       "category": "Gifts",
-      "timestamp": 1797681071,
+      "timestamp": 1797699299,
       "score": 0,
       "discount": 0
     },
@@ -451,10 +425,23 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Introducing-sound-compact-speaker-Lavender/dp/B09ZXJDSL5?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797681069,
+      "timestamp": 1797699297,
+      "score": 0,
+      "discount": 0
+    },
+    {
+      "id": "B0D48X1XRG",
+      "title": "CINCOM 6-Zone Air Compression Leg Massager & Recovery System (Various Sizes) $118 + Free S&H",
+      "image": "https://static.slickdealscdn.com/attachment/9/8/6/1/7/8/300x300/22925787.thumb",
+      "price": "$118",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0D48X1XRG?tag=syncflow-20",
+      "category": "Accessories",
+      "timestamp": 1797699207,
       "score": 0,
       "discount": 0
     }
   ],
-  "updated": 1797681143
+  "updated": 1797699366
 }
