@@ -9,7 +9,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Goldfish-Cheddar-Cheese-Crackers-Carton/dp/B0BZB51C1R?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753360,
+      "timestamp": 1797776487,
       "score": 4,
       "discount": 0
     },
@@ -22,7 +22,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B07X264CSK?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753375,
+      "timestamp": 1797776503,
       "score": 3,
       "discount": 0
     },
@@ -35,7 +35,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Dr-Teals-Soaking-Solution-Lavender/dp/B00LW1KAYC?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753373,
+      "timestamp": 1797776500,
       "score": 3,
       "discount": 0
     },
@@ -48,7 +48,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753367,
+      "timestamp": 1797776494,
       "score": 3,
       "discount": 0
     },
@@ -61,20 +61,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/OGX-Conditioner-Thickening-Moisturizes-Strengthens/dp/B0FSPHXKF2?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1797753365,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B07BQXJ123",
-      "title": "Squirrel Brand Sweet Brown Butter Cashews, 3.5 Ounces Resealable Bag only $2.40 shipped!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2025/01/Squirrel-Brand-Sweet-Brown-Butter-Cashews-3.5-Ounces-Resealable-Bag.jpg",
-      "price": "$2.40",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/gp/product/B07BQXJ123?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797753358,
+      "timestamp": 1797776493,
       "score": 3,
       "discount": 0
     },
@@ -87,7 +74,20 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Natural-Vitality-Anti-Stress-Magnesium-Supplement/dp/B078KJLT6G?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753358,
+      "timestamp": 1797776486,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B07BQXJ123",
+      "title": "Squirrel Brand Sweet Brown Butter Cashews, 3.5 Ounces Resealable Bag only $2.40 shipped!",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2025/01/Squirrel-Brand-Sweet-Brown-Butter-Cashews-3.5-Ounces-Resealable-Bag.jpg",
+      "price": "$2.40",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/gp/product/B07BQXJ123?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797776485,
       "score": 3,
       "discount": 0
     },
@@ -100,20 +100,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B074N8ZYLX?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753357,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B0DK4FDMRM",
-      "title": "Nilla Wafers Mini Cookies, 10 Snack Packs only $2.57 shipped!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
-      "price": "$2.57",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797753350,
+      "timestamp": 1797776484,
       "score": 3,
       "discount": 0
     },
@@ -126,7 +113,20 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B07GKVBQDG?tag=syncflow-20",
       "category": "Home",
-      "timestamp": 1797753349,
+      "timestamp": 1797776477,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B0DK4FDMRM",
+      "title": "Nilla Wafers Mini Cookies, 10 Snack Packs only $2.57 shipped!",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
+      "price": "$2.57",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1797776477,
       "score": 3,
       "discount": 0
     },
@@ -139,7 +139,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Biotin-Vitamins-Collagen-Keratin-Supplement/dp/B09RKDGYJD?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753346,
+      "timestamp": 1797776473,
       "score": 3,
       "discount": 0
     },
@@ -152,7 +152,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0D5K3NJ6S?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753346,
+      "timestamp": 1797776473,
       "score": 3,
       "discount": 0
     },
@@ -165,7 +165,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/0764237268?tag=syncflow-20",
       "category": "Fitness",
-      "timestamp": 1797753345,
+      "timestamp": 1797776472,
       "score": 3,
       "discount": 0
     },
@@ -178,7 +178,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Chips-Ahoy-Cookies-Reeses-Chocolate/dp/B08LGHBB6P?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753345,
+      "timestamp": 1797776472,
       "score": 3,
       "discount": 0
     },
@@ -191,46 +191,33 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/RAYOVAC-60-Pack-Alkaline-Batteries-815-60PPK/dp/B00LHSAARW?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753381,
+      "timestamp": 1797776509,
       "score": 2,
       "discount": 0
     },
     {
-      "id": "B085WSHFVQ",
-      "title": "$23.99 | 4-Pack 46-Oz Corelle Chip Resistant Glass Meal Bowls at Amazon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23006307.thumb",
-      "price": "$23.99",
+      "id": "B0CC5S5NJN",
+      "title": "Deyeek Men's Fleece Sweatpants Open Bottom Straight Leg Sweat Pants for Men $17.99",
+      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22937622.thumb",
+      "price": "$17.99",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B085WSHFVQ?tag=syncflow-20",
+      "url": "https://www.amazon.com/dp/B0CC5S5NJN?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753233,
+      "timestamp": 1797776341,
       "score": 2,
       "discount": 0
     },
     {
-      "id": "B0FBRPG6ZS",
-      "title": "PINSPARK Women's Joggers Pants with Pockets, Stretch Athletic Track Pants $12.99",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22941954.thumb",
-      "price": "$12.99",
+      "id": "B014EUQOGK",
+      "title": "Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV $25",
+      "image": "https://static.slickdealscdn.com/attachment/4/2/8/1/6/300x300/23001195.thumb",
+      "price": "$25",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0FBRPG6ZS?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797753232,
-      "score": 2,
-      "discount": 0
-    },
-    {
-      "id": "B0HST9XCCV",
-      "title": "CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) $20 + Free S&H",
-      "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22997139.thumb",
-      "price": "$20",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0HST9XCCV?tag=syncflow-20",
+      "url": "https://www.amazon.com/dp/B014EUQOGK?tag=syncflow-20",
       "category": "Tech",
-      "timestamp": 1797753150,
+      "timestamp": 1797776297,
       "score": 2,
       "discount": 0
     },
@@ -243,7 +230,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0HC1GCF71?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753367,
+      "timestamp": 1797776494,
       "score": 1,
       "discount": 0
     },
@@ -256,33 +243,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0FVSJLXM3?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753349,
-      "score": 1,
-      "discount": 0
-    },
-    {
-      "id": "B0H6N5L2MW",
-      "title": "HYLEORY Heated Blanket Electric Throw 50\"x60\", Soft Blanket $29.98",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22992972.thumb",
-      "price": "$29.98",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0H6N5L2MW?tag=syncflow-20",
-      "category": "Home",
-      "timestamp": 1797753208,
-      "score": 1,
-      "discount": 0
-    },
-    {
-      "id": "B0H7BHDK3W",
-      "title": "SEESII Cordless Plastic Welder Repair Kit w/ 400 Staples, & Accessories $25.50 + Free S&H",
-      "image": "https://static.slickdealscdn.com/attachment/1/3/8/5/0/5/5/300x300/23006730.thumb",
-      "price": "$25.50",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0H7BHDK3W?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1797753175,
+      "timestamp": 1797776477,
       "score": 1,
       "discount": 0
     },
@@ -295,7 +256,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B093HBBMPT?tag=syncflow-20",
       "category": "Gaming",
-      "timestamp": 1797753386,
+      "timestamp": 1797776514,
       "score": 0,
       "discount": 0
     },
@@ -308,7 +269,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B08MJZYW8P?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1797753382,
+      "timestamp": 1797776511,
       "score": 0,
       "discount": 0
     },
@@ -321,7 +282,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Playground-AI-Powered-Transforms-Not-Machine-Specific/dp/B0D2JGYX3F?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753381,
+      "timestamp": 1797776509,
       "score": 0,
       "discount": 0
     },
@@ -334,7 +295,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B082TPDTM2?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753374,
+      "timestamp": 1797776502,
       "score": 0,
       "discount": 0
     },
@@ -347,10 +308,10 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GVKY8379?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1797753346,
+      "timestamp": 1797776473,
       "score": 0,
       "discount": 0
     }
   ],
-  "updated": 1797753387
+  "updated": 1797776515
 }
