@@ -9,7 +9,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Goldfish-Cheddar-Cheese-Crackers-Carton/dp/B0BZB51C1R?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376498,
+      "timestamp": 1798397406,
       "score": 4,
       "discount": 0
     },
@@ -22,7 +22,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/0764237268?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376456,
+      "timestamp": 1798397361,
       "score": 4,
       "discount": 0
     },
@@ -35,7 +35,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B074N8ZYLX?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376497,
+      "timestamp": 1798397405,
       "score": 3,
       "discount": 0
     },
@@ -48,7 +48,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B07GKVBQDG?tag=syncflow-20",
       "category": "Home",
-      "timestamp": 1798376493,
+      "timestamp": 1798397400,
       "score": 3,
       "discount": 0
     },
@@ -61,20 +61,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376493,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B08LGHBB6P",
-      "title": "CHIPS AHOY! Reese\u2019s Peanut Butter Cup Chocolate Chip Cookies, Family Size only $2.98 shipped!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2026/01/CHIPS-AHOY-Reeses-Peanut-Butter-Cup-Chocolate-Chip-Cookies-Family-Size-14.25-oz-1-1.jpg",
-      "price": "$2.98",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/Chips-Ahoy-Cookies-Reeses-Chocolate/dp/B08LGHBB6P?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1798376490,
+      "timestamp": 1798397400,
       "score": 3,
       "discount": 0
     },
@@ -87,7 +74,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Biotin-Vitamins-Collagen-Keratin-Supplement/dp/B09RKDGYJD?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376490,
+      "timestamp": 1798397397,
       "score": 3,
       "discount": 0
     },
@@ -100,7 +87,20 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0D5K3NJ6S?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376490,
+      "timestamp": 1798397397,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B08LGHBB6P",
+      "title": "CHIPS AHOY! Reese\u2019s Peanut Butter Cup Chocolate Chip Cookies, Family Size only $2.98 shipped!",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2026/01/CHIPS-AHOY-Reeses-Peanut-Butter-Cup-Chocolate-Chip-Cookies-Family-Size-14.25-oz-1-1.jpg",
+      "price": "$2.98",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/Chips-Ahoy-Cookies-Reeses-Chocolate/dp/B08LGHBB6P?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1798397396,
       "score": 3,
       "discount": 0
     },
@@ -113,7 +113,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B09RCSXZYW?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376483,
+      "timestamp": 1798397389,
       "score": 3,
       "discount": 0
     },
@@ -126,7 +126,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Natural-Vitality-Anti-Stress-Magnesium-Supplement/dp/B078KJLT6G?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376481,
+      "timestamp": 1798397388,
       "score": 3,
       "discount": 0
     },
@@ -139,7 +139,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B07BQXJ123?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376479,
+      "timestamp": 1798397385,
       "score": 3,
       "discount": 0
     },
@@ -152,7 +152,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/OGX-Volumizing-Paraben-Free-Sulfate-Free-Surfactants/dp/B00ADRH2OM?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1798376478,
+      "timestamp": 1798397384,
       "score": 3,
       "discount": 0
     },
@@ -165,7 +165,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376478,
+      "timestamp": 1798397384,
       "score": 3,
       "discount": 0
     },
@@ -178,60 +178,21 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Gods-Smuggler-Brother-Andrew-ebook/dp/B0128FHH6O?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376463,
+      "timestamp": 1798397368,
       "score": 3,
       "discount": 0
     },
     {
-      "id": "B0H15CQHMN",
-      "title": "GRACE KARIN Womens Lightweight Cardigan Business Casual Outfits $10",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23064276.thumb",
-      "price": "$10",
+      "id": "B01MXFBNS2",
+      "title": "YMMV - Mentos Pure Fresh Sugar Free Gum with Xylitol, Spearmint, 120 Piece Bag | Chewing Gum, Perfect for Long Lasting Fresh Breath at School, Work & Travel $4.78",
+      "image": "https://static.slickdealscdn.com/attachment/3/5/8/2/4/7/4/0/300x300/23091432.thumb",
+      "price": "$4.78",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0H15CQHMN?tag=syncflow-20",
+      "url": "https://www.amazon.com/dp/B01MXFBNS2?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376377,
+      "timestamp": 1798397255,
       "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B0HH38TYCR",
-      "title": "Belle Poque Women's Vintage Sleeveless Midi Navy Cocktail Dress $14",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23074704.thumb",
-      "price": "$14",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0HH38TYCR?tag=syncflow-20",
-      "category": "Accessories",
-      "timestamp": 1798376387,
-      "score": 2,
-      "discount": 0
-    },
-    {
-      "id": "B0G3TKWFNJ",
-      "title": "Hallmark Keepsake Disney Walle-E Christmas Ornament (Eve) $12.50",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23082087.thumb",
-      "price": "$12.50",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0G3TKWFNJ?tag=syncflow-20",
-      "category": "Gifts",
-      "timestamp": 1798376343,
-      "score": 2,
-      "discount": 0
-    },
-    {
-      "id": "B0G3TJGNP2",
-      "title": "Hallmark Keepsake Nintendo Christmas Ornament (Mario Kart Lakitu) $12",
-      "image": "https://static.slickdealscdn.com/attachment/1/3/0/6/8/2/0/7/300x300/23082363.thumb",
-      "price": "$12",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0G3TJGNP2?tag=syncflow-20",
-      "category": "Gaming",
-      "timestamp": 1798376326,
-      "score": 2,
       "discount": 0
     },
     {
@@ -243,7 +204,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0HC1GCF71?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376503,
+      "timestamp": 1798397411,
       "score": 1,
       "discount": 0
     },
@@ -256,7 +217,33 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0FVSJLXM3?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376487,
+      "timestamp": 1798397394,
+      "score": 1,
+      "discount": 0
+    },
+    {
+      "id": "B0DC5YJ64F",
+      "title": "Furinno GEHRY 5-Tier Bookcase w/ Adjustable Shelves (White) for $45.99 (Reg. $90.84) + Free Shipping",
+      "image": "https://m.media-amazon.com/images/I/610XBqDk-kL._AC_SL500_.jpg",
+      "price": "$45.99",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0DC5YJ64F?tag=syncflow-20",
+      "category": "Accessories",
+      "timestamp": 1798397251,
+      "score": 1,
+      "discount": 0
+    },
+    {
+      "id": "B0H6N5L2MW",
+      "title": "50\" x 60\" HYLEORY Heated Electric Throw Blanket w/ 9 Heat Levels (5 Colors) $30 & More + Free S&H",
+      "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/23091435.thumb",
+      "price": "$30",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0H6N5L2MW?tag=syncflow-20",
+      "category": "Home",
+      "timestamp": 1798397204,
       "score": 1,
       "discount": 0
     },
@@ -269,23 +256,10 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GVKY8379?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798376490,
-      "score": 0,
-      "discount": 0
-    },
-    {
-      "id": "B0HJ9RYJGL",
-      "title": "$449: Apple Watch Series 12 GPS + Cellular 46mm Smartwatch (Various Colors) at Amazon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23088315.thumb",
-      "price": "$449",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0HJ9RYJGL?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1798376383,
+      "timestamp": 1798397397,
       "score": 0,
       "discount": 0
     }
   ],
-  "updated": 1798376503
+  "updated": 1798397411
 }
