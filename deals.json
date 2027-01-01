@@ -9,7 +9,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Goldfish-Cheddar-Cheese-Crackers-Carton/dp/B0BZB51C1R?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771067,
+      "timestamp": 1798806726,
       "score": 4,
       "discount": 0
     },
@@ -22,20 +22,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B074N8ZYLX?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771064,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B0DK4FDMRM",
-      "title": "Nilla Wafers Mini Cookies, 10 Snack Packs only $2.57 shipped!",
-      "image": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
-      "price": "$2.57",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1798771062,
+      "timestamp": 1798806725,
       "score": 3,
       "discount": 0
     },
@@ -48,7 +35,20 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B07GKVBQDG?tag=syncflow-20",
       "category": "Home",
-      "timestamp": 1798771061,
+      "timestamp": 1798806724,
+      "score": 3,
+      "discount": 0
+    },
+    {
+      "id": "B0DK4FDMRM",
+      "title": "Nilla Wafers Mini Cookies, 10 Snack Packs only $2.57 shipped!",
+      "image": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
+      "price": "$2.57",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "url": "https://www.amazon.com/dp/B0DK4FDMRM?tag=syncflow-20",
+      "category": "General",
+      "timestamp": 1798806724,
       "score": 3,
       "discount": 0
     },
@@ -61,7 +61,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Biotin-Vitamins-Collagen-Keratin-Supplement/dp/B09RKDGYJD?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771057,
+      "timestamp": 1798806722,
       "score": 3,
       "discount": 0
     },
@@ -74,7 +74,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0D5K3NJ6S?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771057,
+      "timestamp": 1798806722,
       "score": 3,
       "discount": 0
     },
@@ -87,7 +87,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Chips-Ahoy-Cookies-Reeses-Chocolate/dp/B08LGHBB6P?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771056,
+      "timestamp": 1798806721,
       "score": 3,
       "discount": 0
     },
@@ -100,7 +100,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B09RCSXZYW?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771044,
+      "timestamp": 1798806715,
       "score": 3,
       "discount": 0
     },
@@ -113,7 +113,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/gp/product/B07BQXJ123?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771037,
+      "timestamp": 1798806712,
       "score": 3,
       "discount": 0
     },
@@ -126,7 +126,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/OGX-Volumizing-Paraben-Free-Sulfate-Free-Surfactants/dp/B00ADRH2OM?tag=syncflow-20",
       "category": "Beauty",
-      "timestamp": 1798771036,
+      "timestamp": 1798806711,
       "score": 3,
       "discount": 0
     },
@@ -139,7 +139,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771036,
+      "timestamp": 1798806711,
       "score": 3,
       "discount": 0
     },
@@ -152,7 +152,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Gods-Smuggler-Brother-Andrew-ebook/dp/B0128FHH6O?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771014,
+      "timestamp": 1798806698,
       "score": 3,
       "discount": 0
     },
@@ -165,7 +165,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/Natural-Vitality-Anti-Stress-Magnesium-Supplement/dp/B078KJLT6G?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771006,
+      "timestamp": 1798806691,
       "score": 3,
       "discount": 0
     },
@@ -178,73 +178,21 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/0764237268?tag=syncflow-20",
       "category": "Fitness",
-      "timestamp": 1798770991,
+      "timestamp": 1798806682,
       "score": 3,
       "discount": 0
     },
     {
-      "id": "B0BCHCDG54",
-      "title": "KIND Chewy Granola Bars Variety Pack, Chocolate Chip, Peanut Butter Chocolate Chip, 20 Count $4.27",
-      "image": "https://static.slickdealscdn.com/attachment/1/6/6/7/4/9/1/5/300x300/23140980.thumb",
-      "price": "$4.27",
+      "id": "B0D7GV2MQ8",
+      "title": "Suitisbest Leather Bands Compatible for Apple Watch (Various) $14",
+      "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/23142714.thumb",
+      "price": "$14",
       "rating": "N/A",
       "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0BCHCDG54?tag=syncflow-20",
+      "url": "https://www.amazon.com/dp/B0D7GV2MQ8?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798770938,
+      "timestamp": 1798806586,
       "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B019FWQEPI",
-      "title": "$6.92 or $5.66* | 30-Count Rayovac Fusion AAA Alkaline Batteries at Amazon (23.1\uffe0 each)",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23141472.thumb",
-      "price": "$6.92",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B019FWQEPI?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1798770926,
-      "score": 3,
-      "discount": 0
-    },
-    {
-      "id": "B0G7FHFCNQ",
-      "title": "Prime: YOOPAI 1.75mm High-Speed PETG 3D Printer Filament (Yellow) $10.99 + Free Shipping",
-      "image": "https://static.slickdealscdn.com/attachment/9/8/6/1/7/8/300x300/23114028.thumb",
-      "price": "$10.99",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0G7FHFCNQ?tag=syncflow-20",
-      "category": "Pets",
-      "timestamp": 1798770930,
-      "score": 2,
-      "discount": 0
-    },
-    {
-      "id": "B0BLMQ8BXB",
-      "title": "25-Pc HOTO 3.6V Cordless Electric Rechargeable Screwdriver Kit $28",
-      "image": "https://static.slickdealscdn.com/attachment/1/8/6/3/2/3/2/300x300/23142237.thumb",
-      "price": "$28",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0BLMQ8BXB?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1798770893,
-      "score": 2,
-      "discount": 0
-    },
-    {
-      "id": "B0FJ8GMK6P",
-      "title": "G Gradual Women's Fleece Lined Joggers Hiking Pants w/ 4 Pockets (various) $20",
-      "image": "https://static.slickdealscdn.com/attachment/3/5/9/4/0/2/8/300x300/23142222.thumb",
-      "price": "$20",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0FJ8GMK6P?tag=syncflow-20",
-      "category": "General",
-      "timestamp": 1798770893,
-      "score": 2,
       "discount": 0
     },
     {
@@ -256,7 +204,7 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0FVSJLXM3?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771051,
+      "timestamp": 1798806719,
       "score": 1,
       "discount": 0
     },
@@ -269,36 +217,10 @@
       "reviews": "N/A",
       "url": "https://www.amazon.com/dp/B0GVKY8379?tag=syncflow-20",
       "category": "General",
-      "timestamp": 1798771057,
-      "score": 0,
-      "discount": 0
-    },
-    {
-      "id": "B0C8PSMPTH",
-      "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC $149.95",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23138127.thumb",
-      "price": "$149.95",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0C8PSMPTH?tag=syncflow-20",
-      "category": "Tech",
-      "timestamp": 1798770938,
-      "score": 0,
-      "discount": 0
-    },
-    {
-      "id": "B0G2T13NTV",
-      "title": "LEGO Creator 3 in 1 Iconic Ferris Wheel 31389 $80",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/23137185.thumb",
-      "price": "$80",
-      "rating": "N/A",
-      "reviews": "N/A",
-      "url": "https://www.amazon.com/dp/B0G2T13NTV?tag=syncflow-20",
-      "category": "Gifts",
-      "timestamp": 1798770930,
+      "timestamp": 1798806722,
       "score": 0,
       "discount": 0
     }
   ],
-  "updated": 1798771071
+  "updated": 1798806728
 }
